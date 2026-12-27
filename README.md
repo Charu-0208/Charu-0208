@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**Charu-0208/Charu-0208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Charumathi</h1>
+<h3 align="center">A Java developer obsessed with clean logic and building meaningful things</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently learning
+Servlets, JSP, backend development, and React Js
+
+### 💬 Ask me about
+Java · OOP · JDBC · MySQL · HTML · CSS · JavaScript
+
+### 🛠️ Languages and tools
+<p>
+  <img src="https://skillicons.dev/icons?i=java,mysql,html,css,js,git,github,eclipse,vscode" />
+</p>
+
+### 👩‍💻 My projects
+- **Taxi Booking System**: Java, JDBC, MySQL
+- **Food Delivery Website**: HTML, CSS, JavaScript
+- **Employee Management System**: Java, OOP
+
+All my work is at [github.com/Charu-0208](https://github.com/Charu-0208?tab=repositories)
+
+### ⚡ Fun fact
+I'm teaching myself backend development, one servlet at a time.
