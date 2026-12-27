@@ -1,7 +1,9 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=200&section=header&text=Software%20Developer&fontSize=45&fontColor=ffffff&fontAlignY=40" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Charumathi</h1>
-<h3 align="center">A Java developer obsessed with clean logic and building meaningful things</h3>
+<h3 align="center">A Software developer obsessed with clean logic and building meaningful things</h3>
 
 ---
 
